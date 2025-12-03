@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تأكيد الكود</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <img src="assets/logo.png" class="logo" alt="Logo">
+    <h2>أدخل الكود</h2>
+
+    <form id="codeForm">
+        <input type="text" id="verify_code" placeholder="اكتب أي شيء" required>
+        <button type="submit">التالي</button>
+    </form>
+</div>
+
+<script>
+document.getElementById("codeForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    localStorage.setItem("verify_code", document.getElementById("verify_code").value);
+    window.location.href = "success.html";
+});
+</script>
+
+</body>
+</html>
